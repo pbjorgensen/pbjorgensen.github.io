@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Parker Jorgensen | Geology</title>
-  <meta name="description" content="Parker Jorgensen - geology undergraduate at Utah Valley University studying zircon and titanite petrochronology.">
-  <meta name="keywords" content="geology, zircon, petrochronology, granite, Ibapah">
+  <meta content="Parker Jorgensen - geology undergraduate at Utah Valley University." name="description">
+  <meta content="geology, zircon, titanite, petrochronology, Ibapah stock, Utah Valley University" name="keywords">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,21 +15,21 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Quicksand:wght@300;400;500;600;700&family=Domine:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
   <!-- =======================================================
-  * Template Name: Laura
-  * Template URL: https://bootstrapmade.com/laura-free-creative-bootstrap-theme/
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
   * Updated: Nov 20 2026 with Bootstrap v5.3.9
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
@@ -38,31 +38,36 @@
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-        <h1 class="sitename">Parker Jorgensen</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#resume">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-      <div class="header-social-links">
-        <!-- EDIT: put your real profile links here, or delete these lines -->
-        <a href="https://github.com/YOUR-USERNAME" class="github"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/YOUR-PROFILE" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
-
+    <div class="profile-img">
+      <!-- EDIT: replace assets/img/my-profile-img.jpg with your own photo (same file name) -->
+      <img src="assets/img/my-profile-img.jpg" alt="Parker Jorgensen" class="img-fluid rounded-circle">
     </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Parker Jorgensen</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <!-- EDIT: paste your LinkedIn URL -->
+      <a href="https://www.linkedin.com/in/YOUR-PROFILE" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:parkjorg03@gmail.com" class="email"><i class="bi bi-envelope"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i> Home</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#presentations"><i class="bi bi-easel navicon"></i> Presentations &amp; Awards</a></li>
+        <li><a href="#skills"><i class="bi bi-tools navicon"></i> Skills</a></li>
+        <li><a href="#projects"><i class="bi bi-graph-up navicon"></i> Projects</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+
   </header>
 
   <main class="main">
@@ -70,13 +75,12 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <!-- EDIT: replace assets/img/hero-bg.jpg with one of your own field or outcrop photos (same file name) -->
+      <!-- EDIT: replace assets/img/hero-bg.jpg with one of your own field photos (same file name) -->
       <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
 
-      <div class="container text-center" data-aos="fade-up" data-aos-delay="100">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Parker Jorgensen</h2>
-        <p>GEOLOGY &middot; UTAH VALLEY UNIVERSITY</p>
-        <a href="#about" class="btn-scroll" title="Scroll Down"><i class="bi bi-chevron-down"></i></a>
+        <p>I'm a <span class="typed" data-typed-items="geology student, undergraduate researcher, instructional assistant">geology student</span></p>
       </div>
 
     </section><!-- /Hero Section -->
@@ -85,46 +89,42 @@
     <section id="about" class="about section">
 
       <div class="container section-title" data-aos="fade-up">
-        <span class="description-title">About me</span>
-        <h2>About Me</h2>
-        <p>Igneous petrology, petrochronology and the history of granite plutons</p>
+        <h2>About</h2>
+        <!-- EDIT: one or two sentences about yourself in your own words -->
+        <p>Geology undergraduate at Utah Valley University.</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <!-- EDIT: replace assets/img/profile-img.jpg with your own photo (same file name) -->
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="Parker Jorgensen">
+            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="Parker Jorgensen">
           </div>
           <div class="col-lg-8 content">
-            <h2>Geology undergraduate &amp; researcher</h2>
+            <h2>Geology Undergraduate &amp; Researcher</h2>
             <p class="fst-italic py-3">
-              I study how granite plutons crystallize and cool, using the chemistry and ages recorded in
-              zircon and titanite.
+              Emplacement and differentiation of the two-mica Ibapah stock, Deep Creek Mountains, Utah.
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Sc. Geology (expected 2027)</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>University:</strong> <span>Utah Valley University</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Field:</strong> <span>Geology</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Advisor:</strong> <span>Dr. Mike Stearns</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Pronouns:</strong> <span>he/him</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Research:</strong> <span>Zircon &amp; titanite petrochronology</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Study area:</strong> <span>Ibapah stock, Utah&ndash;Nevada</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Tools:</strong> <span>LA-ICP-MS, R</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Lehi, UT</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span><a href="mailto:parkjorg03@gmail.com">parkjorg03@gmail.com</a></span></li>
                 </ul>
               </div>
             </div>
             <p class="py-3">
-              My undergraduate research focuses on the Ibapah stock, a mineralogically zoned granite pluton on the
-              Utah&ndash;Nevada border. Using laser ablation depth profiles of zircon collected at Penn State's
-              LionChron facility, I look at how temperature and melt chemistry changed as the pluton crystallized.
-              Going forward, I want to combine geochronology, structural geology and petrology to understand how
-              plutons are emplaced and deform.
+              My undergraduate research at Utah Valley University focuses on the emplacement and differentiation of
+              the two-mica Ibapah stock. I have imaged zircon, titanite, monazite, xenotime and garnet by BSE and CL
+              imaging on a scanning electron microscope, and conducted in-situ U&ndash;Pb dating and trace-element
+              analysis of zircon and titanite by LASS-ICP-MS at Penn State's LionChron facility.
             </p>
           </div>
         </div>
@@ -134,12 +134,11 @@
     </section><!-- /About Section -->
 
     <!-- Resume Section -->
-    <section id="resume" class="resume section">
+    <section id="resume" class="resume section light-background">
 
       <div class="container section-title" data-aos="fade-up">
-        <span class="description-title">Experience</span>
-        <h2>Experience</h2>
-        <p>Education, research and field work</p>
+        <h2>Resume</h2>
+        <p>Education, research, teaching and work experience</p>
       </div>
 
       <div class="container">
@@ -147,36 +146,83 @@
         <div class="row">
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
             <h3 class="resume-title">Education</h3>
             <div class="resume-item">
-              <h4>B.S. Geology</h4>
-              <h5>EDIT: years</h5>
+              <h4>B.Sc., Geology</h4>
+              <h5>Expected 2027</h5>
               <p><em>Utah Valley University, Orem, UT</em></p>
-              <p>Coursework in igneous and metamorphic petrology, geochemistry and data analysis in R.</p>
             </div>
+
+            <h3 class="resume-title">Research Experience</h3>
+            <div class="resume-item">
+              <h4>Emplacement and Differentiation of the Two-Mica Ibapah stock, UT</h4>
+              <h5>Spring 2025 &ndash; Present</h5>
+              <p><em>Utah Valley University</em></p>
+              <ul>
+                <li>Collaborated with the Utah Geological Survey on sample collection and preparation</li>
+                <li>Imaged zircon, titanite, monazite, xenotime, and garnet via BSE and CL imaging using a SEM</li>
+                <li>Conducted in-situ U-Pb dating and trace-element analysis of zircon and titanite via LASS-ICP-MS at Penn State's LionChron facility</li>
+                <li>Performed mineral separation and prepared a zircon mount for LASS depth-profiling</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Hydrologic Interactions in the Hobble Creek Watershed, UT</h4>
+              <h5>Fall 2023 &ndash; Spring 2024</h5>
+              <p><em>Utah Valley University</em></p>
+              <ul>
+                <li>Collected streamflow measurements using electromagnetic and Doppler flow sensors to characterize groundwater&ndash;surface water interactions within the watershed</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Teaching Experience</h3>
+            <div class="resume-item">
+              <h4>Instructional Assistant</h4>
+              <p><em>Utah Valley University</em></p>
+              <ul>
+                <li>Spring 2026 &mdash; Introduction to Field Geology (GEO 2500)</li>
+                <li>Fall 2025 &mdash; Earth Materials (GEO 3080)</li>
+                <li>Fall 2024 &mdash; Introduction to Geology (GEO 1010)</li>
+              </ul>
+            </div>
+
           </div>
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Research &amp; Field Experience</h3>
+
+            <h3 class="resume-title">Work Experience</h3>
             <div class="resume-item">
-              <h4>Undergraduate Researcher</h4>
-              <h5>EDIT: years &ndash; Present</h5>
-              <p><em>Utah Valley University, with Dr. Mike Stearns</em></p>
+              <h4>Intern / Off-Road Driver and Data Collector</h4>
+              <h5>May 2025 &ndash; Nov 2025</h5>
+              <p><em>Public Lands Policy Coordinating Office, Utah Department of Natural Resources &mdash; Salt Lake City, UT</em></p>
               <ul>
-                <li>Zircon and titanite petrochronology of the Ibapah stock</li>
-                <li>Laser ablation depth-profile data collected at Penn State's LionChron facility</li>
-                <li>Data processing, statistics and figures in R</li>
+                <li>Conducted repeated 3&ndash;5 day off-road field expeditions over several months, camping in remote terrain to collect video and GPS field data for R.S. 2477 right-of-way documentation</li>
+                <li>Performed various video post-processing tasks and assisted in the completion of office projects using ArcGIS Pro</li>
               </ul>
             </div>
 
             <div class="resume-item">
-              <h4>Field Work</h4>
-              <h5>EDIT: years</h5>
-              <p><em>Utah Public Lands Policy Coordinating Office (PLPCO)</em></p>
+              <h4>Seasonal Trail Crew / Parks Laborer</h4>
+              <h5>May 2024 &ndash; Aug 2024</h5>
+              <p><em>Provo City Parks and Recreation &mdash; Provo, UT</em></p>
               <ul>
-                <li>Week-long stretches of remote off-road field work and camping across Utah</li>
+                <li>Maintained the appearance of facilities and grounds in city parks</li>
+                <li>Created and maintained recreational trails at various trailheads and parks using handheld power equipment and hand tools</li>
               </ul>
             </div>
+
+            <div class="resume-item">
+              <h4>Intern / Summer Hire</h4>
+              <h5>May 2023 &ndash; Aug 2023</h5>
+              <p><em>Genesis Alkali Mining (Presently WE Soda) &mdash; Green River, WY</em></p>
+              <ul>
+                <li>Supported production of high-purity soda ash for domestic and international distribution</li>
+                <li>Operated hand tools and heavy equipment to clear spilled product and relocate soil in active production areas</li>
+                <li>Completed routine safety documentation to support preventative maintenance protocols</li>
+              </ul>
+            </div>
+
           </div>
 
         </div>
@@ -185,25 +231,166 @@
 
     </section><!-- /Resume Section -->
 
-    <!-- Projects Section (uses the template's "services" card styling) -->
+    <!-- Presentations & Awards Section -->
+    <section id="presentations" class="resume section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Presentations &amp; Awards</h2>
+        <p>Conference presentations, grants, honors and affiliations</p>
+      </div>
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <h3 class="resume-title">Conference Presentations</h3>
+            <div class="resume-item">
+              <h5>2026</h5>
+              <p><strong>Jorgensen P.B.</strong>, Stearns, M.A., Schoonover, E.J., McVey, J., Zircon and Titanite
+                Petrochronology Record Episodic Melt&ndash;Fluid Migration During Protracted Emplacement of the
+                Compositionally Zoned Ibapah stock, Deep Creek Mountains, UT. <em>AGU Fall Meeting</em> (poster, accepted).</p>
+            </div>
+            <div class="resume-item">
+              <h5>2026</h5>
+              <p>Toke, N.A., Johnson, D., Smith, K., <strong>Jorgensen, P.B.</strong>, Ramos, H., Distributed Late
+                Quaternary Faulting and Uplifted Strath Surfaces Within a 5-km-Wide Zone of the Footwall of the
+                Northern Provo Segment of the Wasatch Fault. <em>AGU Fall Meeting</em> (poster, accepted).</p>
+            </div>
+            <div class="resume-item">
+              <h5>2024</h5>
+              <p>Abraham, R., <strong>Jorgensen, P.B.</strong>, Nelson, D.T., Groundwater and Surface Water
+                Interactions in the Hobble Creek Watershed. <em>Utah Conference on Undergraduate Research</em> (poster).</p>
+            </div>
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <h3 class="resume-title">Grants Awarded</h3>
+            <div class="resume-item">
+              <h4>UVU URSCA Research Grant</h4>
+              <h5>2025 &ndash; 2026</h5>
+            </div>
+
+            <h3 class="resume-title">Awards &amp; Honors</h3>
+            <div class="resume-item">
+              <ul>
+                <li>NSF Pro-STEM Scholarship (2023 &ndash; 2027)</li>
+                <li>GSA J. David Lowell Field Camp Scholarship (2026)</li>
+                <li>Robert K. &amp; Anne S. Peper Physical Science Scholarship (2023 &ndash; 2025)</li>
+                <li>UVU Reach Milestone 1 (2023 &ndash; 2024)</li>
+                <li>Dean's List: Fall 2022, Spring 2023, Spring 2024, Spring 2025, Fall 2025, Spring 2026</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Professional Affiliations</h3>
+            <div class="resume-item">
+              <ul>
+                <li>American Geophysical Union (since 2026)</li>
+                <li>Utah Geological Association (since 2026)</li>
+                <li>Geological Society of America (since 2025)</li>
+                <li>Earth Science Student Association (since 2023)</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Service</h3>
+            <div class="resume-item">
+              <ul>
+                <li>Earth Science Student Association Representative (Spring 2023 &ndash; Fall 2025)</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Presentations & Awards Section -->
+
+    <!-- Skills Section (resume-style lists instead of percentage bars) -->
+    <section id="skills" class="resume section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>Technical skills and experience</p>
+      </div>
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <h3 class="resume-title">Analytical</h3>
+            <div class="resume-item">
+              <h4>LASS-ICP-MS</h4>
+              <p><em>U-Pb dating and trace element analysis of zircon and titanite</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Scanning Electron Microscopy</h4>
+              <p><em>Backscatter electron imaging; cathodoluminescence imaging; energy dispersive spectroscopy element analysis</em></p>
+            </div>
+
+            <h3 class="resume-title">Laboratory</h3>
+            <div class="resume-item">
+              <h4>Petrographic Characterization</h4>
+              <p><em>Transmitted &amp; reflected optical microscopy</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Mechanical Processing and Sample Preparation</h4>
+              <p><em>Crushing, disc milling; sieving, panning; zircon picking/mounting</em></p>
+            </div>
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <h3 class="resume-title">Field</h3>
+            <div class="resume-item">
+              <h4>Geologic Mapping and Research Areas</h4>
+              <p><em>Central Wasatch Range, Goshen Canyon, Parowan Gap, Virgin Anticline, Star Range,
+                Deep Creek Range, UT; Poleta Folds, CA</em></p>
+            </div>
+
+            <h3 class="resume-title">Scientific Software</h3>
+            <div class="resume-item">
+              <h4>Data Reduction, Processing, and Figure Design</h4>
+              <p><em>Iolite v4; IsoplotR; R; Adobe Illustrator; Fiji (ImageJ); Stereonet</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Geographic Information Systems</h4>
+              <p><em>ArcGIS Pro; QGIS</em></p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Projects Section (uses the template's "services" styling) -->
     <section id="projects" class="services section">
 
       <div class="container section-title" data-aos="fade-up">
-        <span class="description-title">Projects</span>
         <h2>Projects</h2>
         <p>Data analysis and research write-ups</p>
       </div>
 
       <div class="container">
 
-        <div class="row gy-4 justify-content-center">
+        <div class="row gy-4">
 
-          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item position-relative">
-              <div class="icon"><i class="bi bi-graph-up icon"></i></div>
-              <h4><a href="final_project.html" class="stretched-link">Cooling Recorded in Zircon Rims</a></h4>
-              <p>Do zircon exteriors record cooler crystallization temperatures than their interiors?
-                 A paired statistical comparison of Ti-in-zircon depth profiles from the Ibapah stock (R Markdown report).</p>
+          <div class="col-lg-6 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon flex-shrink-0"><i class="bi bi-thermometer-half"></i></div>
+            <div>
+              <h4 class="title"><a href="final_project.html" class="stretched-link">EDIT: Project title</a></h4>
+              <!-- EDIT: one or two sentences describing the final project -->
+              <p class="description">EDIT: short description of the final project.</p>
             </div>
           </div><!-- End Project Item -->
 
@@ -214,32 +401,37 @@
     </section><!-- /Projects Section -->
 
     <!-- Contact Section -->
-    <section id="contact" class="contact section">
+    <section id="contact" class="contact section light-background">
 
       <div class="container section-title" data-aos="fade-up">
-        <span class="description-title">Contact</span>
         <h2>Contact</h2>
-        <p>Get in touch</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4 justify-content-center">
+        <div class="row gy-4">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex flex-column justify-content-center align-items-center">
-              <i class="bi bi-geo-alt"></i>
-              <h3>Location</h3>
-              <p>Utah Valley University, Utah</p>
-            </div>
-          </div>
+          <div class="col-lg-6">
+            <div class="info-wrap">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex flex-column justify-content-center align-items-center info-item-borders">
-              <i class="bi bi-envelope"></i>
-              <h3>Email</h3>
-              <!-- EDIT: put in the email address you want public, or delete this block -->
-              <p><a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Location</h3>
+                  <p>Lehi, UT</p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p><a href="mailto:parkjorg03@gmail.com">parkjorg03@gmail.com</a></p>
+                </div>
+              </div>
+
+              <!-- Phone number left off on purpose; this page is public. Add it here if you want it shown. -->
+
             </div>
           </div>
 
@@ -251,20 +443,18 @@
 
   </main>
 
-  <footer id="footer" class="footer position-relative dark-background">
+  <footer id="footer" class="footer position-relative light-background">
+
     <div class="container">
-      <h3 class="sitename">Parker Jorgensen</h3>
-      <p>Geology &middot; Utah Valley University</p>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Parker Jorgensen</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          <!-- The free template's license requires keeping this credit -->
-          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> & <a href="https://foliopage.com">FolioPage</a>
-        </div>
+      <div class="copyright text-center ">
+        <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">Parker Jorgensen</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        <!-- The free template's license requires keeping this credit -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> & <a href="https://foliopage.com">FolioPage</a>
       </div>
     </div>
+
   </footer>
 
   <!-- Scroll Top -->
@@ -276,10 +466,13 @@
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
